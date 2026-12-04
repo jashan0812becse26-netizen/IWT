@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 23-24 | Selectors, Specificity &amp; Inheritance</title>
+  <style>
+    /* Inheritance: color & font-family inherit into child elements */
+    .profile-container { font-family: Arial, sans-serif; color: #1f2937; padding: 20px; border: 1px solid #cbd5e1; }
+
+    /* Element selector (specificity 0,0,1) */
+    p { color: #374151; }
+
+    /* Class selector (specificity 0,1,0) */
+    .info-line { color: #0369a1; font-weight: bold; }
+
+    /* Combined / descendant selector (specificity 0,1,1) */
+    .profile-container .info-line { color: #0f766e; }
+
+    /* Attribute selector */
+    a[href^="mailto:"] { color: #b91c1c; text-decoration: none; font-weight: bold; }
+
+    /* ID selector wins over element and class (specificity 1,0,0) */
+    #student-roll { color: #7c2d12; background-color: #ffedd5; padding: 4px 8px; display: inline-block; }
+  </style>
+</head>
+<body>
+  <div class="profile-container">
+    <h1>Jashan Sharma</h1>
+    <p id="student-roll">Roll Number: 2610990812 (ID Selector)</p>
+    <p class="info-line">Department: CSE Core, Semester 1 &mdash; Chitkara University</p>
+    <p>Contact: <a href="mailto:jashan0812.becse26@chitkara.edu.in">jashan0812.becse26@chitkara.edu.in</a></p>
+  </div>
+</body>
+</html>
