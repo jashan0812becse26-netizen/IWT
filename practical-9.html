@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 17-18 | Student Portal (UI/UX)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f7fa; color: #1f2937; line-height: 1.5; }
+    header { background: #1e293b; color: #ffffff; padding: 16px 24px; }
+    nav a { color: #e2e8f0; margin-right: 16px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .card { background: #ffffff; padding: 20px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e5e7eb; }
+    button { background: #b91c1c; color: #ffffff; border: none; padding: 10px 16px; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #991b1b; }
+    .feedback { margin-top: 12px; padding: 10px; border-radius: 4px; background: #ecfdf5; color: #065f46; display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara Student Portal</h1>
+    <nav aria-label="Main Portal Navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#quick-request">Quick Request</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="dashboard" class="card">
+      <h2>Student Summary</h2>
+      <p><strong>Name:</strong> Jashan Sharma</p>
+      <p><strong>Roll Number:</strong> 2610990812</p>
+      <p><strong>Email:</strong> jashan0812.becse26@chitkara.edu.in</p>
+      <p><strong>Program:</strong> B.E. CSE Core, Semester 1 (Chitkara University)</p>
+    </section>
+
+    <section id="quick-request" class="card">
+      <h2>Quick Feedback / Support Note</h2>
+      <form id="portalForm">
+        <label for="subject">Subject:</label><br />
+        <input type="text" id="subject" name="subject" value="Lab Record Verification" required /><br /><br />
+
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="3" cols="45" required>Submitted by Jashan Sharma (2610990812) for 26CSE0106.</textarea><br /><br />
+
+        <button type="submit">Send Feedback</button>
+      </form>
+      <div id="feedbackBox" class="feedback" role="status">Feedback recorded for Jashan Sharma (2610990812).</div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("portalForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("feedbackBox").style.display = "block";
+    });
+  </script>
+</body>
+</html>
