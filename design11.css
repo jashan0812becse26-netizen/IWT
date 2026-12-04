@@ -1,0 +1,14 @@
+/* labs21_22_styles.css - External CSS */
+.external-box {
+  background-color: #f8fafc;
+  border-left: 4px solid #b91c1c;
+  padding: 16px;
+  margin-top: 16px;
+  font-size: 1rem;
+}
+
+.highlight-text {
+  color: #1d4ed8;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
