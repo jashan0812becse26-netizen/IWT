@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 21-22 | Inline, Internal &amp; External CSS</title>
+  <link rel="stylesheet" href="labs21_22_styles.css" />
+  <style>
+    /* Internal CSS */
+    body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; margin: 24px; color: #111827; }
+    h1 { color: #991b1b; font-size: 1.8rem; }
+    .internal-note { background-color: #fef3c7; padding: 12px 16px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>CSS Types, Colors, Units &amp; Typography</h1>
+  <!-- Inline CSS example -->
+  <p style="color: #065f46; font-size: 1.05em;">
+    <strong>Student:</strong> Jashan Sharma | <strong>Roll No:</strong> 2610990812 | <strong>Email:</strong> jashan0812.becse26@chitkara.edu.in
+  </p>
+
+  <p class="internal-note">
+    This paragraph uses <strong>Internal CSS</strong> at Chitkara University (CSE Core, Semester 1).
+  </p>
+
+  <div class="external-box">
+    <p class="highlight-text">This section uses External CSS (labs21_22_styles.css).</p>
+    <p>Demonstrating rem/em units, colors, borders, and typography.</p>
+  </div>
+</body>
+</html>
