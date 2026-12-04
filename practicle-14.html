@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 27-28 | CSS Flexbox Catalogue</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f8fafc; }
+    .header-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .flex-grid { display: flex; flex-wrap: wrap; gap: 16px; justify-content: flex-start; }
+    .item-card {
+      flex: 1 1 250px;
+      max-width: 320px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .price { font-weight: bold; color: #0f766e; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="header-bar">
+    <div>
+      <h1>Campus Lab &amp; Study Kits</h1>
+      <p>Jashan Sharma (2610990812) | jashan0812.becse26@chitkara.edu.in | Chitkara University</p>
+    </div>
+  </div>
+
+  <div class="flex-grid">
+    <div class="item-card">
+      <div>
+        <h3>HTML5 &amp; CSS3 Handbook</h3>
+        <p>Core tags, semantic layout, box model, and Flexbox reference.</p>
+      </div>
+      <div class="price">Included in Lab</div>
+    </div>
+    <div class="item-card">
+      <div>
+        <h3>Bootstrap 5 Toolkit</h3>
+        <p>Responsive grid system, navbar, cards, and form utilities.</p>
+      </div>
+      <div class="price">Included in Lab</div>
+    </div>
+    <div class="item-card">
+      <div>
+        <h3>Deployment Checklist</h3>
+        <p>Browser DevTools audit, validation, and GitHub Pages steps.</p>
+      </div>
+      <div class="price">Included in Lab</div>
+    </div>
+  </div>
+</body>
+</html>
