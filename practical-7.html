@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 13-14 | HTML5 Validated Registration Form</title>
+</head>
+<body>
+  <h1>Validated Student Registration Form</h1>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Validation Rules Applied</legend>
+
+      <label for="fullName">Full Name (3–50 chars, letters &amp; spaces):</label><br />
+      <input
+        type="text"
+        id="fullName"
+        name="fullName"
+        value="Jashan Sharma"
+        minlength="3"
+        maxlength="50"
+        pattern="[A-Za-z ]+"
+        title="Enter 3 to 50 letters and spaces only"
+        required
+      /><br /><br />
+
+      <label for="roll">Roll Number (10 digits):</label><br />
+      <input
+        type="text"
+        id="roll"
+        name="roll"
+        value="2610990812"
+        minlength="10"
+        maxlength="10"
+        pattern="[0-9]{10}"
+        title="Roll number must be exactly 10 digits"
+        required
+      /><br /><br />
+
+      <label for="uniEmail">University Email:</label><br />
+      <input
+        type="email"
+        id="uniEmail"
+        name="uniEmail"
+        value="jashan0812.becse26@chitkara.edu.in"
+        required
+      /><br /><br />
+
+      <label for="pass">Password (min 6 chars):</label><br />
+      <input
+        type="password"
+        id="pass"
+        name="pass"
+        minlength="6"
+        maxlength="24"
+        placeholder="At least 6 characters"
+        required
+      /><br /><br />
+
+      <label for="semester">Semester (1 to 8):</label><br />
+      <input
+        type="number"
+        id="semester"
+        name="semester"
+        value="1"
+        min="1"
+        max="8"
+        required
+      /><br /><br />
+
+      <label for="labHours">Weekly Practice Hours (1 to 40):</label><br />
+      <input
+        type="number"
+        id="labHours"
+        name="labHours"
+        value="8"
+        min="1"
+        max="40"
+        required
+      /><br /><br />
+
+      <input type="checkbox" id="agree" name="agree" required />
+      <label for="agree">I verify that these student details are correct.</label><br /><br />
+
+      <button type="submit">Submit Validated Form</button>
+    </fieldset>
+  </form>
+</body>
+</html>
