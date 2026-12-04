@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 25-26 | CSS Box Model Card</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f1f5f9; padding: 32px; }
+    .service-card {
+      width: 340px;
+      min-height: 240px;
+      padding: 20px;
+      margin: 0 auto;
+      border: 3px solid #1e293b;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    }
+    .service-card h2 { margin-top: 0; color: #b91c1c; }
+    .badge { display: inline-block; background: #1e293b; color: #fff; padding: 4px 10px; border-radius: 4px; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <article class="service-card">
+    <span class="badge">CSE Core &bull; Sem 1</span>
+    <h2>Student Lab Pass</h2>
+    <p><strong>Name:</strong> Jashan Sharma</p>
+    <p><strong>Roll No:</strong> 2610990812</p>
+    <p><strong>Email:</strong> jashan0812.becse26@chitkara.edu.in</p>
+    <p><strong>Institute:</strong> Chitkara University</p>
+  </article>
+</body>
+</html>
