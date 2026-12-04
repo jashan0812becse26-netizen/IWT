@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 19-20 | Accessible Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #ffffff; color: #111827; line-height: 1.6; }
+    .skip-link { position: absolute; left: -9999px; }
+    .skip-link:focus { position: static; display: inline-block; padding: 8px 12px; background: #111827; color: #ffffff; }
+    a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+    header, main, footer { max-width: 900px; margin: 0 auto; padding: 16px; }
+    header { border-bottom: 2px solid #111827; }
+    nav ul { list-style: none; padding: 0; display: flex; gap: 16px; }
+    nav a { color: #1d4ed8; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>Accessible Student Portal &mdash; Chitkara University</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#profile">Student Profile</a></li>
+        <li><a href="#help-form">Support Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section id="profile" aria-labelledby="profile-heading">
+      <h2 id="profile-heading">Student Profile</h2>
+      <img src="student-avatar-placeholder.png" alt="Profile icon for Jashan Sharma, Roll Number 2610990812" width="64" height="64" />
+      <p><strong>Name:</strong> Jashan Sharma</p>
+      <p><strong>Roll Number:</strong> 2610990812</p>
+      <p><strong>Department &amp; Semester:</strong> B.E. CSE Core, Semester 1</p>
+      <p><strong>Email:</strong> <a href="mailto:jashan0812.becse26@chitkara.edu.in">jashan0812.becse26@chitkara.edu.in</a></p>
+    </section>
+
+    <section id="help-form" aria-labelledby="form-heading">
+      <h2 id="form-heading">Accessible Inquiry Form</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="accName">Student Name</label><br />
+          <input type="text" id="accName" name="accName" value="Jashan Sharma" required />
+        </div><br />
+        <div>
+          <label for="accEmail">University Email</label><br />
+          <input type="email" id="accEmail" name="accEmail" value="jashan0812.becse26@chitkara.edu.in" required />
+        </div><br />
+        <div>
+          <label for="accQuery">Accessibility or Lab Query</label><br />
+          <textarea id="accQuery" name="accQuery" rows="3" cols="45" required>Roll No 2610990812 - CSE Core Sem 1</textarea>
+        </div><br />
+        <button type="submit">Submit Inquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Chitkara University | Jashan Sharma (2610990812)</p>
+  </footer>
+</body>
+</html>
