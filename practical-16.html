@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 31-32 | Pseudo-Classes &amp; Pseudo-Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #ffffff; color: #111827; }
+    .tag-list { list-style: none; padding: 0; }
+    .tag-list li { padding: 8px 0; }
+    .tag-list li::before { content: "▸ "; color: #b91c1c; font-weight: bold; }
+    .tag-list li:hover { color: #1d4ed8; }
+    .verified-badge::after { content: " [Verified Student]"; color: #047857; font-weight: bold; }
+    a.ext-link::after { content: " ↗"; font-size: 0.9em; }
+    a.ext-link:visited { color: #6b21a8; }
+    input:focus { border: 2px solid #1d4ed8; outline: none; background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <h1>Pseudo-Classes &amp; Pseudo-Elements Demo</h1>
+  <p class="verified-badge">Jashan Sharma &mdash; Roll No: 2610990812 &mdash; CSE Core Sem 1</p>
+
+  <ul class="tag-list">
+    <li>Chitkara University</li>
+    <li>Email: jashan0812.becse26@chitkara.edu.in</li>
+    <li>Course: 26CSE0106</li>
+  </ul>
+
+  <p><a class="ext-link" href="https://www.chitkara.edu.in" target="_blank" rel="noopener">Visit Chitkara University</a></p>
+  <label for="quickNote">Try :focus state:</label>
+  <input type="text" id="quickNote" value="Jashan Sharma (2610990812)" />
+</body>
+</html>
