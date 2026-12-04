@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Optimized Chitkara CSE College Event Page by Jashan Sharma (2610990812)" />
+  <title>Labs 41-44 | Optimized Event Webpage</title>
+  <link rel="preload" href="event-styles.min.css" as="style" />
+  <link rel="stylesheet" href="event-styles.min.css" />
+</head>
+<body>
+  <header>
+    <h1>Chitkara CSE TechFest 2026</h1>
+    <p>Coordinator/Participant: <strong>Jashan Sharma</strong> (Roll No: <strong>2610990812</strong>)</p>
+    <p>Email: <a href="mailto:jashan0812.becse26@chitkara.edu.in">jashan0812.becse26@chitkara.edu.in</a></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Optimized Responsive Banner</h2>
+      <picture>
+        <source media="(min-width: 800px)" srcset="banner-large.webp" type="image/webp" />
+        <source media="(min-width: 480px)" srcset="banner-medium.webp" type="image/webp" />
+        <img src="banner-small.jpg" alt="Chitkara CSE TechFest Banner" width="800" height="400" loading="eager" />
+      </picture>
+    </section>
+
+    <section>
+      <h2>Event Media Gallery (Lazy Loaded)</h2>
+      <figure>
+        <img src="event-photo1.jpg" alt="Coding Session" width="400" height="250" loading="lazy" />
+        <figcaption>Web Tech Hands-on Lab Session</figcaption>
+      </figure>
+      <figure>
+        <img src="event-photo2.jpg" alt="Presentation Hall" width="400" height="250" loading="lazy" />
+        <figcaption>Project Presentations</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Audio Briefing</h2>
+      <audio controls preload="metadata">
+        <source src="event-audio.mp3" type="audio/mpeg" />
+        Your browser does not support audio playback.
+      </audio>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>Jashan Sharma (2610990812) &bull; Chitkara University CSE Core Semester 1</small></p>
+  </footer>
+</body>
+</html>
