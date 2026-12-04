@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 33-34 | Transforms, Transitions &amp; Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 32px; background: #f8fafc; }
+    @keyframes pulseCard {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+      100% { transform: translateY(0px); }
+    }
+    .anim-card {
+      max-width: 360px;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: pulseCard 3s ease-in-out infinite;
+    }
+    .anim-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+    }
+    .btn-anim {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 16px;
+      background: #b91c1c;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+    .btn-anim:hover {
+      background: #7f1d1d;
+      transform: translateX(4px);
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS3 Motion &amp; Interactive Effects</h1>
+  <div class="anim-card">
+    <h2>Jashan Sharma</h2>
+    <p><strong>Roll No:</strong> 2610990812</p>
+    <p><strong>Email:</strong> jashan0812.becse26@chitkara.edu.in</p>
+    <p>Chitkara University &bull; CSE Core Sem 1</p>
+    <a href="https://www.chitkara.edu.in" target="_blank" rel="noopener" class="btn-anim">Explore University</a>
+  </div>
+</body>
+</html>
