@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 11-12 | Student Registration Portal</title>
+</head>
+<body>
+  <h1>Chitkara University - Student Registration Form</h1>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal &amp; Academic Information</legend>
+
+      <label for="studentName">Full Name:</label><br />
+      <input type="text" id="studentName" name="studentName" value="Jashan Sharma" /><br /><br />
+
+      <label for="rollNo">Roll Number:</label><br />
+      <input type="text" id="rollNo" name="rollNo" value="2610990812" /><br /><br />
+
+      <label for="email">Email Address:</label><br />
+      <input type="email" id="email" name="email" value="jashan0812.becse26@chitkara.edu.in" /><br /><br />
+
+      <label for="password">Portal Password:</label><br />
+      <input type="password" id="password" name="password" placeholder="Enter password" /><br /><br />
+
+      <label for="department">Department &amp; Semester:</label><br />
+      <select id="department" name="department">
+        <option value="CSE-Core-Sem1" selected>CSE Core - Semester 1</option>
+        <option value="CSE-Core-Sem2">CSE Core - Semester 2</option>
+      </select><br /><br />
+
+      <span>Session Mode:</span><br />
+      <input type="radio" id="modeLab" name="mode" value="lab" checked />
+      <label for="modeLab">Lab Session</label>
+      <input type="radio" id="modeOnline" name="mode" value="online" />
+      <label for="modeOnline">Online Reference</label><br /><br />
+
+      <span>Tracks of Interest:</span><br />
+      <input type="checkbox" id="trackHtml" name="tracks" value="html-css" checked />
+      <label for="trackHtml">HTML5 &amp; CSS3</label>
+      <input type="checkbox" id="trackBs" name="tracks" value="bootstrap" checked />
+      <label for="trackBs">Bootstrap 5</label>
+      <input type="checkbox" id="trackDeploy" name="tracks" value="deploy" />
+      <label for="trackDeploy">GitHub Pages</label><br /><br />
+
+      <label for="remarks">Remarks / Notes:</label><br />
+      <textarea id="remarks" name="remarks" rows="4" cols="45">Registered for 26CSE0106 Introduction to Web Technologies.</textarea><br /><br />
+
+      <button type="submit">Register</button>
+      <button type="reset">Clear Form</button>
+    </fieldset>
+  </form>
+</body>
+</html>
